@@ -1,1 +1,1 @@
-{"apk":{"name":"q7x2m9ph_0.1.14.apk","sha256":"0bcc4bcda2475410d9fcc67a8d41b440ebf5489a7604dca67fe25ed648568281","size":3343978},"minSdk":21,"notes":"0.1.14：播放页竖屏剧全屏铺满（照参考版式，画面占满标题以上空间并裁切填满）；横屏剧保持居中 16:9 不裁切。","packageName":"com.hongguotv.phone","schema":1,"tag":"v0.1.14-ph","versionCode":15,"versionName":"0.1.14"}
+{"versionCode": 16, "versionName": "0.1.15", "tag": "v0.1.15-ph", "asset": "q7x2m9ph_0.1.15.apk", "sha256": "f244f8aecd7ea9f7eda0fed5fdc46dbe470cd67ac55dc6f72f7f996bb792f910"}
